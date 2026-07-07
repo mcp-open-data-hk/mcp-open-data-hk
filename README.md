@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/mcp-open-data-hk-mcp-open-data-hk-badge.png)](https://mseep.ai/app/mcp-open-data-hk-mcp-open-data-hk)
+
 # mcp-open-data-hk
 
 [![smithery badge](https://smithery.ai/badge/@mcp-open-data-hk/mcp-open-data-hk)](https://smithery.ai/server/@mcp-open-data-hk/mcp-open-data-hk)
